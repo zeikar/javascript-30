@@ -29,7 +29,7 @@ function displayTimeLeft(secondsLeft) {
   const displayTime = formatTime(minutes, seconds);
 
   timerDisplay.textContent = displayTime;
-  document.title = displayTime;
+  document.title = `${displayTime} · JavaScript30 Day 29: Countdown Timer`;
 }
 
 function displayEndTime(timestamp) {
